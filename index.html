@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Вадим — Developer · Резюме</title>
+<meta name="description" content="Вадим — разработчик SaaS-продуктов, Telegram-сервисов и веб-приложений. Портфолио и проекты.">
+<style>
+  :root{
+    --ink:#1a1a2e; --muted:#5b6076; --line:#e6e8f0;
+    --accent:#6d28d9; --accent2:#a78bfa; --chipbg:#f3f0fd; --bg:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#eef0f5}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Inter",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink); line-height:1.5; -webkit-font-smoothing:antialiased;
+  }
+  .page{
+    width:210mm; min-height:297mm; margin:18px auto; background:var(--bg);
+    padding:18mm 16mm; box-shadow:0 8px 40px rgba(20,20,50,.12);
+  }
+  header{display:flex;justify-content:space-between;align-items:flex-start;
+    border-bottom:2px solid var(--accent); padding-bottom:14px; margin-bottom:16px}
+  .name{font-size:30px;font-weight:800;letter-spacing:-.4px}
+  .name span{color:var(--accent)}
+  .role{font-size:14px;color:var(--accent);font-weight:600;margin-top:2px;letter-spacing:.3px}
+  .contacts{font-size:12px;color:var(--muted);text-align:right;line-height:1.7}
+  .contacts b{color:var(--ink)}
+  .contacts a{color:var(--accent);text-decoration:none}
+  section{margin-bottom:15px}
+  h2{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.2px;
+    color:var(--accent);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+  h2::after{content:"";flex:1;height:1px;background:var(--line)}
+  .summary{font-size:13px;color:#33384d}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{font-size:11.5px;background:var(--chipbg);color:var(--accent);
+    padding:4px 10px;border-radius:20px;font-weight:600;border:1px solid #e6def9}
+  .proj{margin-bottom:13px}
+  .proj-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:3px}
+  .proj-title{font-size:15px;font-weight:700}
+  .proj-title em{font-style:normal;color:var(--accent);font-weight:700}
+  .proj-tag{font-size:11px;color:#fff;background:var(--accent);padding:2px 9px;border-radius:5px;font-weight:600;white-space:nowrap}
+  .proj-tag.live{background:#16a34a}
+  .proj-sub{font-size:12px;color:var(--muted);margin-bottom:6px;font-weight:500}
+  ul.bullets{list-style:none;font-size:12.5px;color:#33384d}
+  ul.bullets li{position:relative;padding-left:15px;margin-bottom:3px}
+  ul.bullets li::before{content:"▸";position:absolute;left:0;color:var(--accent2);font-weight:700}
+  .stack{font-size:11px;color:var(--muted);margin-top:5px}
+  .stack b{color:#33384d}
+  .links-inline{font-size:11.5px;color:var(--muted);margin-top:5px}
+  .links-inline a{color:var(--accent);text-decoration:none;border-bottom:1px solid #e6def9}
+  .proof{display:grid;grid-template-columns:1fr 1fr;gap:7px 22px}
+  .proof-item{font-size:12.5px;display:flex;flex-direction:column}
+  .proof-item .lbl{font-weight:700;color:var(--ink);font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+  .proof-item .val a{color:var(--accent);text-decoration:none}
+  .proof-item .val.muted{color:var(--muted);font-size:11.5px}
+  footer{margin-top:14px;border-top:1px solid var(--line);padding-top:8px;
+    font-size:10.5px;color:#9aa0b4;text-align:center}
+  @media print{
+    html,body{background:#fff}
+    .page{margin:0;box-shadow:none;width:auto;min-height:auto;padding:12mm 14mm}
+    @page{size:A4;margin:0}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div>
+      <div class="name">Вадим <span>·</span> Developer</div>
+      <div class="role">SaaS-продукты · Telegram-сервисы · Веб-приложения · Автоматизация</div>
+    </div>
+    <div class="contacts">
+      <div><b>20 лет</b> · Москва</div>
+      <div>Email: <a href="mailto:agfarovtimur88@gmail.com">agfarovtimur88@gmail.com</a></div>
+      <div>GitHub: <a href="https://github.com/goodfipi-dotcom">github.com/goodfipi-dotcom</a></div>
+      <div>Telegram: <a href="https://t.me/VEXEXPRESS_BOT">@VEXEXPRESS_BOT</a> (проект)</div>
+    </div>
+  </header>
+
+  <section>
+    <h2>О себе</h2>
+    <p class="summary">
+      Разработчик веб- и SaaS-продуктов. Веду проекты полным циклом — от архитектуры и
+      серверной логики до клиентского интерфейса, платежей и автоматизации. Активно использую
+      современные AI-инструменты (Claude, GPT, Gemini), VS&nbsp;Code, Claude&nbsp;Code и
+      MCP-серверы для ускорения разработки. Есть действующие проекты в продакшене с реальными
+      пользователями. Быстро разбираюсь в новых технологиях и довожу продукт до рабочего результата.
+    </p>
+  </section>
+
+  <section>
+    <h2>Навыки</h2>
+    <div class="chips">
+      <span class="chip">SaaS-разработка</span>
+      <span class="chip">Telegram-боты и Mini Apps</span>
+      <span class="chip">Платёжные интеграции</span>
+      <span class="chip">REST API</span>
+      <span class="chip">AI-assisted development</span>
+      <span class="chip">VPN-сервисы</span>
+      <span class="chip">Автоматизация процессов</span>
+      <span class="chip">Python · FastAPI</span>
+      <span class="chip">React · Vite · Tailwind</span>
+      <span class="chip">Docker · Linux</span>
+      <span class="chip">SQLite · базы данных</span>
+      <span class="chip">MCP-серверы · AI-агенты</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Проекты</h2>
+
+    <div class="proj">
+      <div class="proj-head">
+        <div class="proj-title"><em>VPN-сервис</em> — подписочный сервис в Telegram</div>
+        <div class="proj-tag live">В продакшене</div>
+      </div>
+      <div class="proj-sub">Действующий проект. Разработан и поддерживается самостоятельно — от инфраструктуры до интерфейса.</div>
+      <ul class="bullets">
+        <li>Подписочная модель: тарифы, оплата и автоматическая выдача доступа без ручного участия.</li>
+        <li>Интеграция платежей: банковские карты и СБП (эквайринг), Telegram&nbsp;Stars, криптовалюта.</li>
+        <li>Telegram Mini App: личный кабинет, покупка подписки, выдача и установка конфигурации в один тап.</li>
+        <li>Автоматическое управление конфигурациями и ключами доступа, ограничения по тарифу и устройствам.</li>
+        <li>Реферальная программа, история платежей, админ-панель с аналитикой пользователей и подписок.</li>
+        <li>Мульти-серверная инфраструктура и авто-обновление конфигураций на стороне клиента.</li>
+      </ul>
+      <div class="stack"><b>Стек:</b> Python · FastAPI · aiogram · React · Vite · Tailwind · SQLite · Docker · Vercel</div>
+      <div class="links-inline">
+        Бот: <a href="https://t.me/VEXEXPRESS_BOT">@VEXEXPRESS_BOT</a> &nbsp;·&nbsp;
+        Репозитории — приватные, доступ по запросу.
+      </div>
+    </div>
+
+    <div class="proj">
+      <div class="proj-head">
+        <div class="proj-title"><em>VSH Service</em> — маркетплейс услуг</div>
+        <div class="proj-tag">Экосистема проектов</div>
+      </div>
+      <div class="proj-sub">Платформа для соединения заказчиков и исполнителей в сфере услуг.</div>
+      <ul class="bullets">
+        <li>Агрегатор: грузоперевозки, грузчики, демонтаж, строительные и бытовые услуги.</li>
+        <li>Связка «заказчик ↔ исполнитель»: публикация заявок, отклики, подбор исполнителя под задачу.</li>
+        <li>Архитектура из нескольких сервисов: Telegram-бот, клиентское Mini App, серверная логика заявок.</li>
+        <li>Опыт проектирования продукта с нуля и запуска MVP по пользовательским сценариям.</li>
+      </ul>
+      <div class="links-inline">
+        <a href="https://github.com/goodfipi-dotcom/vsh-service">vsh-service</a> &nbsp;·&nbsp;
+        <a href="https://github.com/goodfipi-dotcom/vshservv-1.2-tgbot-">бот (vshservv)</a> &nbsp;·&nbsp;
+        <a href="https://github.com/goodfipi-dotcom/mini-appsvsh-1.1-app-">Mini App (mini-appsvsh)</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Ссылки и подтверждения</h2>
+    <div class="proof">
+      <div class="proof-item"><span class="lbl">GitHub</span><span class="val"><a href="https://github.com/goodfipi-dotcom">github.com/goodfipi-dotcom</a></span></div>
+      <div class="proof-item"><span class="lbl">Telegram-проект</span><span class="val"><a href="https://t.me/VEXEXPRESS_BOT">@VEXEXPRESS_BOT</a></span></div>
+      <div class="proof-item"><span class="lbl">VSH — сервис</span><span class="val"><a href="https://github.com/goodfipi-dotcom/vsh-service">github.com/…/vsh-service</a></span></div>
+      <div class="proof-item"><span class="lbl">VSH — Mini App</span><span class="val"><a href="https://github.com/goodfipi-dotcom/mini-appsvsh-1.1-app-">github.com/…/mini-appsvsh</a></span></div>
+      <div class="proof-item"><span class="lbl">VPN — репозитории</span><span class="val muted">приватные, доступ по запросу</span></div>
+      <div class="proof-item"><span class="lbl">Демо / скриншоты</span><span class="val muted">предоставляются по запросу</span></div>
+    </div>
+  </section>
+
+  <footer>
+    Вадим · Developer · Москва · 2026
+  </footer>
+
+</div>
+</body>
+</html>
