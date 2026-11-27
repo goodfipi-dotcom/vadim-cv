@@ -93,5 +93,5 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: .9re
   .case, .skills, .contact { break-inside: avoid; padding-block: 10px; }
   .case { grid-template-columns: 1fr 2fr; }
   .skills-grid { grid-template-columns: repeat(3, 1fr); gap: 15px; }
-  .contact a::after { content: " · agfarovtimur88@gmail.com"; }
+  .contact a::after { content: " · t.me/Vadsokpass"; }
 }
