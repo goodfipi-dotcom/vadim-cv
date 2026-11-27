@@ -30,6 +30,9 @@ nav a:hover { text-decoration: underline; }
 h1, .section-title, .feature h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
 h1 { margin: 22px 0; font-size: clamp(4.3rem, 7.6vw, 7rem); line-height: .95; letter-spacing: -.07em; }
 .intro-copy { max-width: 545px; align-self: center; }
+.intro-heading { display: flex; gap: clamp(12px, 2.2vw, 32px); align-items: center; flex-wrap: wrap; }
+.portrait { display: block; flex: none; width: clamp(66px, 9vw, 124px); aspect-ratio: 4 / 5; border-radius: 50% 50% 46% 46%; overflow: hidden; background: #ddd2c2; }
+.portrait img { display: block; width: 180%; height: auto; transform: translate(-12%, -7%); }
 .lead { font-size: clamp(1.24rem, 2vw, 1.58rem); line-height: 1.33; letter-spacing: -.025em; margin-bottom: 14px; }
 .intro-copy > p:last-of-type, .skills p, .case-copy p, .contact p { color: var(--muted); }
 .button { display: inline-flex; align-items: center; gap: 20px; border-radius: 5px; background: #422953; color: white; padding: 13px 21px; text-decoration: none; font-weight: 600; }
@@ -67,6 +70,7 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: .9re
 }
 @media (max-width: 389px) {
   .wrap { width: calc(100% - 32px); }
+  .intro-heading h1 { font-size: clamp(3.3rem, 16vw, 4rem); }
   nav { gap: 10px; }
   nav a { font-size: .83rem; }
 }
